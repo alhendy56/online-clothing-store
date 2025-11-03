@@ -2,11 +2,12 @@ import { useAuth } from "@/_core/hooks/useAuth";
 import Header from "@/components/Header";
 import { Button } from "@/components/ui/button";
 import { trpc } from "@/lib/trpc";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { Trash2 } from "lucide-react";
 
 export default function Cart() {
   const { user, isAuthenticated } = useAuth();
+  const [, setLocation] = useLocation();
   const { data: cartItems, isLoading } = trpc.cart.getCart.useQuery();
   const { data: products } = trpc.products.getAll.useQuery();
 
@@ -132,7 +133,12 @@ export default function Cart() {
                   <span>${totalInDollars}</span>
                 </div>
 
-                <Button className="w-full mb-3">Proceed to Checkout</Button>
+                <Button
+                  className="w-full mb-3"
+                  onClick={() => setLocation("/checkout")}
+                >
+                  Proceed to Checkout
+                </Button>
                 <Link href="/shop">
                   <Button variant="outline" className="w-full">
                     Continue Shopping

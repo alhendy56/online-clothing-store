@@ -92,3 +92,16 @@
 - Admin Dashboard with 5 main sections (Analytics, Products, Categories, Orders, Settings)
 - Email linked: ahm029679@gmail.com
 - Admin role assigned and activated
+
+
+## Advanced Features (Phase 7)
+- [ ] Implement product search functionality
+- [ ] Add payment gateway integration (Stripe/PayPal)
+- [ ] Implement order creation and tracking
+- [ ] Add email notifications for orders
+- [ ] Implement product filtering by price range
+- [ ] Add product reviews and ratings
+- [ ] Implement wishlist functionality
+- [ ] Add performance optimizations
+- [ ] Implement admin product CRUD operations (backend)
+- [ ] Add inventory management system
