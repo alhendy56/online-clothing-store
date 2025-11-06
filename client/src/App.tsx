@@ -10,6 +10,9 @@ import Cart from "./pages/Cart";
 import ProductDetail from "./pages/ProductDetail";
 import AdminDashboard from "./pages/AdminDashboard";
 import Checkout from "./pages/Checkout";
+import Wishlist from "./pages/Wishlist";
+import Promotions from "./pages/Promotions";
+import About from "./pages/About";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -21,6 +24,9 @@ function Router() {
       <Route path="/cart" component={Cart} />
       <Route path="/admin" component={AdminDashboard} />
       <Route path="/checkout" component={Checkout} />
+      <Route path="/wishlist" component={Wishlist} />
+      <Route path="/promotions" component={Promotions} />
+      <Route path="/about" component={About} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
